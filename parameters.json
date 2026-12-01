@@ -23,5 +23,8 @@
     "trajectory": [],
     "collided": false,
     "num_falling_particles" : 13,
-    "spacing" : 0.5
+    "spacing" : 0.5,
+    "tau_relax": 1e-4,
+    "max_frames": 5000,
+    "seed": null
 }
