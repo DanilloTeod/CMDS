@@ -1,4 +1,9 @@
 # CMDS
+
+<div align="center">
+  <img src="multiple_particle_fall_600.gif" width="580" alt="CMDS: animação da simulação 2D com trajetórias e colisões de partículas">
+  <p><em>Particle-collision simulation · Simulação de colisões de partículas</em></p>
+</div>
 Simulação de dinâmica molecular clássica
 
 ---
